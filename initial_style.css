@@ -1,0 +1,149 @@
+:root {
+    /* Dynamic values mapped directly from the UI design spec */
+    --primary-color: #0F172A;
+    --secondary-color: #F4A261;
+    --text-dark: #0F172A;
+    --text-light: #FFFFFF;
+    --text-muted: #9da4ad;
+    --border-color: rgba(255, 255, 255, 0.08);
+    --bg-light-gray: #F8FAFC;
+    --primary-font: 'Inter', sans-serif;
+    --secondary-font: 'Inter', sans-serif;
+  }
+
+  .btn-expert {
+    display: inline-block;
+    background: var(--secondary-color);
+    color: var(--primary-color);
+    font-weight: 700;
+    padding: 0.8rem 2.4rem;
+    border-radius: 60px;
+}  
+
+  /* --- Base & Reset --- */
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--primary-font);
+    font-size: 18px;
+    color: var(--text-dark);
+    background-color: var(--bg-light-gray);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 { 
+    font-family: var(--primary-font); 
+    font-weight: 800; 
+    color: var(--text-dark); 
+  }
+
+  h2{
+    font-size: 40px;
+  }
+  a { text-decoration: none; color: inherit; transition: all 0.25s ease; }
+  img { max-width: 100%; height: auto; display: block; }
+  
+  /* ============================================================
+     BOOTSTRAP-COMPATIBLE GRID SYSTEM
+  ============================================================ */
+  .container {
+    width: 100%;
+    padding-right: 20px;
+    padding-left: 20px;
+    margin-right: auto;
+    margin-left: auto;
+  }
+  @media (min-width: 576px) { .container { max-width: 540px; } }
+  @media (min-width: 768px) { .container { max-width: 720px; } }
+  @media (min-width: 992px) { .container { max-width: 960px; } }
+  @media (min-width: 1200px) { .container { max-width: 1140px; } }
+  @media (min-width: 1400px) { .container { max-width: 1320px; } }
+  
+  .container-fluid {
+    width: 100%;
+    padding-right: 0;
+    padding-left: 0;
+  }
+  
+  .row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: -15px;
+    margin-left: -15px;
+  }
+  .row > * {
+    flex-shrink: 0;
+    width: 100%;
+    max-width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+  }
+  .col-12 { flex: 0 0 auto; width: 100%; }
+  .col-6  { flex: 0 0 auto; width: 50%; }
+  
+  @media (min-width: 576px) {
+    .col-sm-6 { flex: 0 0 auto; width: 50%; }
+  }
+  @media (min-width: 768px) {
+    .col-md-3 { flex: 0 0 auto; width: 25%; }
+    .col-md-4 { flex: 0 0 auto; width: 33.33333333%; }
+    .col-md-5 { flex: 0 0 auto; width: 41.66666667%; }
+    .col-md-6 { flex: 0 0 auto; width: 50%; }
+    .col-md-7 { flex: 0 0 auto; width: 58.33333333%; }
+    .col-md-8 { flex: 0 0 auto; width: 66.66666667%; }
+  }
+  @media (min-width: 992px) {
+    .col-lg-3 { flex: 0 0 auto; width: 25%; }
+    .col-lg-4 { flex: 0 0 auto; width: 33.33333333%; }
+    .col-lg-5 { flex: 0 0 auto; width: 41.66666667%; }
+    .col-lg-6 { flex: 0 0 auto; width: 50%; }
+    .col-lg-7 { flex: 0 0 auto; width: 58.33333333%; }
+    .col-lg-8 { flex: 0 0 auto; width: 66.66666667%; }
+    .col-lg-10 { flex: 0 0 auto; width: 83.33333333%; }
+  }
+  
+  /* ============================================================
+     UTILITY CLASSES
+  ============================================================ */
+  .d-flex { display: flex !important; }
+  .d-none { display: none !important; }
+  .flex-column { flex-direction: column !important; }
+  .flex-wrap { flex-wrap: wrap !important; }
+  .align-items-center { align-items: center !important; }
+  .align-items-start  { align-items: flex-start !important; }
+  .align-items-stretch { align-items: stretch !important; }
+  .justify-content-between { justify-content: space-between !important; }
+  .justify-content-center  { justify-content: center !important; }
+  .justify-content-start   { justify-content: flex-start !important; }
+  
+  @media (min-width: 768px) {
+    .d-md-flex { display: flex !important; }
+    .d-md-none { display: none !important; }
+    .flex-md-row { flex-direction: row !important; }
+  }
+  @media (min-width: 992px) {
+    .d-lg-flex { display: flex !important; }
+    .d-lg-block { display: block !important; }
+  }
+  
+  /* Spacing Helpers */
+  .mb-2 { margin-bottom: 0.5rem !important; }
+  .mb-3 { margin-bottom: 1rem !important; }
+  .mb-4 { margin-bottom: 1.5rem !important; }
+  .mb-5 { margin-bottom: 3rem !important; }
+  .mt-5 { margin-top: 3rem !important; }
+  .me-2 { margin-right: 0.5rem !important; }
+  .mx-auto { margin-left: auto !important; margin-right: auto !important; }
+  
+  /* Text Utility Classes */
+  .text-center  { text-align: center !important; }
+  .text-start   { text-align: left !important; }
+  .text-uppercase{ text-transform: uppercase !important; }
+  .position-relative { position: relative !important; }
+  .w-100 { width: 100% !important; }
+  .h-100 { height: 100% !important; }
+  
+  /* Gap Elements */
+  .gap-2 { gap: 0.5rem !important; }
+  .gap-3 { gap: 1rem !important; }
+  .gap-4 { gap: 1.5rem !important; }
