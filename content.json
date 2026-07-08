@@ -1,0 +1,502 @@
+{
+  "vars": {
+    "site": {
+      "title": "Comfort Air Solutions · Premium HVAC",
+      "brand": "ComfortAir"
+    },
+    "nav": {
+      "brandLink": "index.php",
+      "phoneLink": "tel:1234567890",
+      "mobileCta": "CALL NOW",
+      "toggleLabel": "Toggle navigation menu",
+      "links": [
+        {
+          "label": "Home",
+          "url": "index.php"
+        },
+        {
+          "label": "Services",
+          "url": "services.php"
+        },
+        {
+          "label": "Problem",
+          "url": "problem.php"
+        },
+        {
+          "label": "Services Area",
+          "url": "services-area.php"
+        },
+        {
+          "label": "About Us",
+          "url": "about.php"
+        },
+        {
+          "label": "Teams",
+          "url": "teams.php"
+        },
+        {
+          "label": "Mentenance",
+          "url": "maintenance.php"
+        },
+        {
+          "label": "Contact",
+          "url": "contact.php"
+        }
+      ]
+    },
+    "hero": {
+      "badge": "24/7 Emergency HVAC Service",
+      "titleLine1": "COMFORT YOU CAN",
+      "titleLine2": "COUNT ON.",
+      "highlight": "EVERY SEASON.",
+      "description": "Fast, reliable & professional HVAC services to keep your home or business comfortable all year round.",
+      "primaryButton": {
+        "text": "REQUEST SERVICE",
+        "url": "#"
+      },
+      "secondaryButton": {
+        "text": "CALL NOW",
+        "url": "#"
+      },
+      "rating": "5.0",
+      "reviewText": "Based on 2,000+ Reviews",
+      "trustedLine1": "Trusted by",
+      "trustedLine2": "Thousands of Homeowners",
+      "image": {
+        "src": "./assets/img/hero_01.webp",
+        "alt": "HVAC Services"
+      },
+      "avatars": [
+        {
+          "src": "https://ui-avatars.com/api/?name=Sarah+M&background=random&size=40",
+          "alt": "Sarah"
+        },
+        {
+          "src": "https://ui-avatars.com/api/?name=James+R&background=random&size=40",
+          "alt": "James"
+        },
+        {
+          "src": "https://ui-avatars.com/api/?name=Emily+T&background=random&size=40",
+          "alt": "Emily"
+        }
+      ],
+      "stats": [
+        {
+          "number": "15+",
+          "label": "Years of Experience"
+        },
+        {
+          "number": "2,000+",
+          "label": "5-Star Reviews"
+        },
+        {
+          "number": "Licensed & Insured",
+          "label": "For Your Protection"
+        },
+        {
+          "number": "10,000+",
+          "label": "Happy Customers"
+        }
+      ]
+    },
+    "services": {
+      "label": "Services",
+      "title": "Popular HVAC",
+      "highlight": "Services",
+      "description": "Professional, reliable, and affordable solutions for every season  from emergency repairs to full system installations.",
+      "cards": [
+        {
+          "title": "Air Conditioning Repair",
+          "description": "Fast diagnosis and repair for all AC makes and models. Get your home cool again within hours.",
+          "buttonText": "Learn more",
+          "buttonLink": "#"
+        },
+        {
+          "title": "Heating & Furnace Repair",
+          "description": "Expert furnace and heat pump repair to keep your home warm and energy-efficient all winter long.",
+          "buttonText": "Learn more",
+          "buttonLink": "#"
+        },
+        {
+          "title": "24/7 Emergency HVAC",
+          "description": "Round-the-clock emergency service for sudden breakdowns. We arrive fast and fix it right.",
+          "buttonText": "Learn more",
+          "buttonLink": "#"
+        },
+        {
+          "title": "Preventive Maintenance",
+          "description": "Seasonal tune-ups and inspections that extend equipment life and prevent costly breakdowns.",
+          "buttonText": "Learn more",
+          "buttonLink": "#"
+        },
+        {
+          "title": "New System Installation",
+          "description": "Professional installation of high-efficiency AC, heat pumps, furnaces, and ductwork.",
+          "buttonText": "Learn more",
+          "buttonLink": "#"
+        },
+        {
+          "title": "Duct Cleaning & Sealing",
+          "description": "Improve indoor air quality and system efficiency with professional duct cleaning and sealing.",
+          "buttonText": "Learn more",
+          "buttonLink": "#"
+        }
+      ]
+    },
+    "emergency": {
+      "label": "24/7 Support",
+      "title": "Emergency HVAC",
+      "highlight": "Services",
+      "description": "When your system fails, we're here  day or night. Fast response, expert repair, and peace of mind.",
+      "cards": [
+        {
+          "badge": "24/7",
+          "title": "Emergency Repair",
+          "description": "Round-the-clock service for sudden breakdowns. Our team arrives fast to restore your comfort.",
+          "buttonText": "Call Now",
+          "buttonLink": "#"
+        },
+        {
+          "badge": "Fast",
+          "title": "Same-Day Service",
+          "description": "We prioritize your comfort  same-day dispatch for most emergencies. No long waits.",
+          "buttonText": "Learn More",
+          "buttonLink": "#"
+        },
+        {
+          "badge": "Transparent",
+          "title": "No Overtime Fees",
+          "description": "Honest pricing with no hidden charges. Emergency or not  you pay a fair rate.",
+          "buttonText": "View Details",
+          "buttonLink": "#"
+        },
+        {
+          "badge": "Certified",
+          "title": "Licensed & Insured",
+          "description": "All our emergency technicians are fully licensed, insured, and background-checked.",
+          "buttonText": "Our Team",
+          "buttonLink": "#"
+        },
+        {
+          "badge": "Quick",
+          "title": "1-Hour Response",
+          "description": "We guarantee rapid response times. Most calls are answered and dispatched within 60 minutes.",
+          "buttonText": "Learn More",
+          "buttonLink": "#"
+        },
+        {
+          "badge": "Free",
+          "title": "Free Diagnostic Check",
+          "description": "We diagnose the issue at no cost. You only pay for the repair  no surprises.",
+          "buttonText": "Call Now",
+          "buttonLink": "#"
+        }
+      ]
+    },
+    "whyChoose": {
+      "label": "Why Choose Us",
+      "title": "Built on Trust &",
+      "highlight": "Expertise",
+      "lead": "We're not just HVAC technicians  we're your neighbors.",
+      "description": "Every job is backed by honesty, skill, and a genuine commitment to your comfort. We've earned the trust of thousands of homeowners through consistent, reliable service.",
+      "ratingText": "4.9 / 5.0 · 2,000+ Reviews",
+      "ratingSubtext": "Join our family of satisfied customers",
+      "buttonText": "Read Reviews",
+      "buttonLink": "#",
+      "features": [
+        {
+          "title": "Experienced Techs",
+          "description": "Certified, trained, and ready for any HVAC challenge."
+        },
+        {
+          "title": "Honest & Transparent",
+          "description": "No hidden fees, no upsells  just honest advice."
+        },
+        {
+          "title": "Fast Response",
+          "description": "We arrive quickly, diagnose fast, and fix it right."
+        },
+        {
+          "title": "Licensed & Insured",
+          "description": "Full protection for your peace of mind."
+        },
+        {
+          "title": "24/7 Support",
+          "description": "Emergency help anytime  day or night."
+        },
+        {
+          "title": "Long-Term Comfort",
+          "description": "We ensure your system runs efficiently for years."
+        }
+      ]
+    },
+    "maintenance": {
+      "label": "Maintenance",
+      "title": "Protect Your System",
+      "highlight": "All Year Long",
+      "description": "Regular maintenance extends equipment life, improves efficiency, and prevents costly breakdowns. Choose a plan that fits your needs.",
+      "plans": [
+        {
+          "name": "Basic Plan",
+          "price": "$149",
+          "period": "/year",
+          "description": "Essential coverage for budget-conscious homeowners.",
+          "features": [
+            "Seasonal tune-up",
+            "Filter replacement",
+            "System inspection",
+            "Priority scheduling"
+          ],
+          "buttonText": "Choose Plan",
+          "buttonLink": "#"
+        },
+        {
+          "name": "Plus Plan",
+          "badge": "Best Value",
+          "price": "$249",
+          "period": "/year",
+          "description": "Our most popular plan for complete peace of mind.",
+          "features": [
+            "Everything in Basic",
+            "Priority emergency service",
+            "Condenser coil cleaning",
+            "15% off repairs",
+            "Extended warranty coverage"
+          ],
+          "buttonText": "Choose Plan",
+          "buttonLink": "#"
+        },
+        {
+          "name": "Premium Plan",
+          "price": "$399",
+          "period": "/year",
+          "description": "Comprehensive coverage for maximum protection.",
+          "features": [
+            "Everything in Plus",
+            "2 seasonal tune-ups",
+            "Duct cleaning & sealing",
+            "25% off repairs",
+            "No overtime charges",
+            "Annual system performance review"
+          ],
+          "buttonText": "Choose Plan",
+          "buttonLink": "#"
+        }
+      ],
+      "guaranteeTitle": "100% Satisfaction Guarantee",
+      "guaranteeText": "Not happy with your plan? We'll adjust it or refund you  no questions asked."
+    },
+    "testimonials": {
+      "label": "Testimonials",
+      "title": "What Our Customers",
+      "highlight": "Say About Us",
+      "description": "Real reviews from real homeowners. We take pride in every job, and our customers feel the difference.",
+      "items": [
+        {
+          "quote": "\"The technician arrived on time, explained everything clearly, and had our AC running perfectly in under an hour. Professional from start to finish.\"",
+          "name": "Sarah Mitchell",
+          "location": "Austin, TX",
+          "avatar": "https://ui-avatars.com/api/?name=Sarah+Mitchell&background=random&size=48",
+          "alt": "Sarah"
+        },
+        {
+          "quote": "\"We've used them for both repairs and maintenance. Honest pricing, no upsells, and they actually care about keeping our system efficient.\"",
+          "name": "James Carter",
+          "location": "Denver, CO",
+          "avatar": "https://ui-avatars.com/api/?name=James+Carter&background=random&size=48",
+          "alt": "James"
+        },
+        {
+          "quote": "\"Our furnace went out on the coldest night of the year. They came within an hour, fixed it quickly, and charged a fair price. Absolute lifesavers.\"",
+          "name": "Emily Wong",
+          "location": "Portland, OR",
+          "avatar": "https://ui-avatars.com/api/?name=Emily+Wong&background=random&size=48",
+          "alt": "Emily"
+        }
+      ],
+      "summary": [
+        {
+          "value": "4.9",
+          "label": "Average Rating"
+        },
+        {
+          "value": "2,000+",
+          "label": "Satisfied Customers"
+        },
+        {
+          "value": "100%",
+          "label": "Satisfaction Guarantee"
+        }
+      ]
+    },
+    "faq": {
+      "label": "FAQ",
+      "title": "Frequently Asked",
+      "highlight": "Questions",
+      "description": "Everything you need to know before scheduling your service. If you don't see your question here, just give us a call.",
+      "items": [
+        {
+          "question": "How quickly can you respond to an emergency?",
+          "answer": "We offer 24/7 emergency service and typically arrive within 60 minutes of your call. Our team is standing by day and night, including weekends and holidays."
+        },
+        {
+          "question": "Are you licensed and insured?",
+          "answer": "Yes, we are fully licensed and insured in all areas we serve. We carry liability insurance and workers' compensation coverage for your complete peace of mind."
+        },
+        {
+          "question": "What brands of HVAC equipment do you service?",
+          "answer": "We service all major brands including Carrier, Trane, Lennox, Rheem, Goodman, Bryant, and many more. Our technicians are trained on all makes and models."
+        },
+        {
+          "question": "Do you offer financing options?",
+          "answer": "Yes, we partner with trusted financing providers to offer flexible payment plans for repairs, replacements, and new installations. Ask us about 0% interest options."
+        },
+        {
+          "question": "How often should I schedule maintenance?",
+          "answer": "We recommend a seasonal tune-up twice a year  once in the spring for your AC, and once in the fall for your heating system. Our maintenance plans make it easy."
+        },
+        {
+          "question": "Do you provide free estimates?",
+          "answer": "Absolutely. We offer free, no-obligation estimates for all repairs, replacements, and new installations. We'll assess your system and provide a clear, upfront price."
+        }
+      ],
+      "ctaTitle": "Still have questions? We're here to help.",
+      "ctaText": "Our friendly team is ready to answer any question you have  no pressure, just honest advice.",
+      "buttonText": "Talk to an Expert",
+      "buttonLink": "#"
+    },
+    "contact": {
+      "label": "Get Started",
+      "title": "Request Service",
+      "highlight": "Today",
+      "description": "Book online or call us now  we're ready to help.",
+      "cards": [
+        {
+          "title": "Book Online",
+          "description": "Schedule your service instantly using our online booking system. Choose a time that works best for you.",
+          "buttonText": "Book Service",
+          "buttonLink": "#"
+        },
+        {
+          "title": "Call Us Now",
+          "description": "Speak directly with one of our friendly HVAC specialists. We're available 24/7 for emergencies.",
+          "buttonText": "(555) 123-4567",
+          "buttonLink": "#"
+        }
+      ],
+      "formTitle": "Quick Service Request",
+      "fields": {
+        "namePlaceholder": "Full Name",
+        "phonePlaceholder": "Phone Number",
+        "emailPlaceholder": "Email Address",
+        "messagePlaceholder": "Brief description of your issue (optional)",
+        "servicePlaceholder": "Select Service Type",
+        "services": [
+          "AC Repair",
+          "Heating Repair",
+          "Emergency Service",
+          "Maintenance Plan",
+          "New Installation",
+          "Duct Cleaning"
+        ],
+        "submitText": "Submit Request"
+      },
+      "trustBadges": [
+        "Licensed & Insured",
+        "5-Star Rated",
+        "24/7 Support"
+      ]
+    },
+    "footer": {
+      "brand": "ComfortAir",
+      "description": "Premium HVAC services you can trust. Keeping your home comfortable every season.",
+      "quickTitle": "Quick Links",
+      "contactTitle": "Contact Info",
+      "hoursTitle": "Operating Hours",
+      "links": [
+        {
+          "label": "Home",
+          "url": "index.php"
+        },
+        {
+          "label": "Services",
+          "url": "secvices.php"
+        },
+        {
+          "label": "Problem",
+          "url": "problem.php"
+        },
+        {
+          "label": "Services Area",
+          "url": "services-area.php"
+        },
+        {
+          "label": "About Us",
+          "url": "about.php"
+        },
+        {
+          "label": "Contact",
+          "url": "teams.php"
+        }
+      ],
+      "socials": [
+        {
+          "label": "Facebook",
+          "url": "#"
+        },
+        {
+          "label": "Instagram",
+          "url": "#"
+        },
+        {
+          "label": "X (Twitter)",
+          "url": "#"
+        },
+        {
+          "label": "YouTube",
+          "url": "#"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "#"
+        }
+      ],
+      "address": "123 Comfort Lane,<br>Suite 200, Austin, TX 78701",
+      "phone": "(555) 123-4567",
+      "phoneLink": "#",
+      "email": "info@comfortair.com",
+      "emailLink": "#",
+      "hours": [
+        {
+          "day": "Monday - Friday",
+          "time": "7:00 AM - 8:00 PM"
+        },
+        {
+          "day": "Saturday",
+          "time": "8:00 AM - 6:00 PM"
+        },
+        {
+          "day": "Sunday",
+          "time": "9:00 AM - 5:00 PM"
+        }
+      ],
+      "emergencyLabel": "24/7 Emergency",
+      "emergencyValue": "Always Open",
+      "copyright": "© 2026 ComfortAir Solutions. All rights reserved.",
+      "bottomLinks": [
+        {
+          "label": "Privacy Policy",
+          "url": "#"
+        },
+        {
+          "label": "Terms of Service",
+          "url": "#"
+        },
+        {
+          "label": "Sitemap",
+          "url": "#"
+        }
+      ]
+    }
+  }
+}
