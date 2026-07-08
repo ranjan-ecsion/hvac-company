@@ -743,7 +743,7 @@
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-  <script src="script.js" data-json="content.json"></script>
+  <script src="script.js" data-json="index_content.json"></script>
   <script>
     function toggleFaq(element) {
       const allItems = document.querySelectorAll('.faq-1 .item');
