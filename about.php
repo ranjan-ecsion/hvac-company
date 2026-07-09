@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Elite HVAC Engineering</title>
+    <title>{{vars.site.title}}</title>
     <link rel="stylesheet" href="initial_style.css">
     <link rel="stylesheet" href="theme.css">
 </head>
@@ -14,10 +14,10 @@
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-lg-6">
-                    <span class="premium-eyebrow"><i class="fa-solid fa-shield-halved"></i> Our Core Mandate</span>
-                    <h1 class="premium-title">Architecting Climate <br><span>Stability for Dallas.</span></h1>
+                    <span class="premium-eyebrow"><i class="fa-solid fa-shield-halved"></i> {{vars.hero.ourCoreMandateText}}</span>
+                    <h1 class="premium-title">{{vars.hero.architectingClimateTitle}} <br><span>{{vars.hero.stabilityDallasText}}</span></h1>
                     <p class="lead-text">
-                        We moved beyond standard HVAC service to define a new tier of environmental control. Our history is built on precision, thermal integrity, and a refusal to compromise on mechanical standards.
+                        {{vars.hero.weMovedBeyondStandardHvacServiceDescription}}
                     </p>
                 </div>
                 <div class="col-lg-6">
@@ -25,15 +25,15 @@
                         <div class="col-md-6 mb-4">
                             <div class="value-card">
                                 <i class="fa-solid fa-microchip"></i>
-                                <h4>Mechanical Purity</h4>
-                                <p>Laboratory-grade air filtration and high-flow dynamic systems.</p>
+                                <h4>{{vars.hero.mechanicalPurityTitle}}</h4>
+                                <p>{{vars.hero.laboratoryGradeAirFiltrationHighFlowDescription}}</p>
                             </div>
                         </div>
                         <div class="col-md-6 mb-4">
                             <div class="value-card">
                                 <i class="fa-solid fa-timeline"></i>
-                                <h4>Zero Latency</h4>
-                                <p>Proactive monitoring ensures systems operate before failures occur.</p>
+                                <h4>{{vars.hero.zeroLatencyTitle}}</h4>
+                                <p>{{vars.hero.proactiveMonitoringEnsuresSystemsOperateBeforeDescription}}</p>
                             </div>
                         </div>
                     </div>
@@ -49,14 +49,14 @@
             <div class="row align-items-center">
                 <div class="col-lg-6 mb-5">
                     <div class="img-wrap">
-                        <img src="./assets/img/a-decade-of-thermal-precision.webp" alt="Precision Engineering">
+                        <img src="{{vars.story.aDecadeThermalPrecisionImageSrc}}" alt="{{vars.story.precisionEngineeringImageAlt}}">
                     </div>
                 </div>
                 <div class="col-lg-6">
                     <div class="story-narrative">
-                        <h2>A Decade of <br>Thermal Precision.</h2>
-                        <p>What began as a specialized engineering project in the heart of Dallas has evolved into the region's premier climate infrastructure firm. We didn't want to be the biggest; we set out to be the most precise.</p>
-                        <p>Our story is written in the silence of high-performance systems and the longevity of our installations. We treat every home as a unique thermal ecosystem, requiring a bespoke approach that standard service providers simply cannot match.</p>
+                        <h2>{{vars.story.aDecadeTitle}} <br>{{vars.story.thermalPrecisionText}}</h2>
+                        <p>{{vars.story.whatBeganAsSpecializedEngineeringProjectDescription}}</p>
+                        <p>{{vars.story.ourStoryWrittenSilenceHighPerformanceDescription}}</p>
                     </div>
                 </div>
             </div>
@@ -69,8 +69,8 @@
         <div class="row">
             <div class="col-12">
                 <div class="section-header">
-                    <span class="sub-label">OUR MANDATE</span>
-                    <h2>Architectural Integrity &<br>Operational Excellence.</h2>
+                    <span class="sub-label">{{vars.mission.ourMandateLabel}}</span>
+                    <h2>{{vars.mission.architecturalIntegrityTitle}}<br>{{vars.mission.operationalExcellenceText}}</h2>
                 </div>
             </div>
         </div>
@@ -80,11 +80,9 @@
             <div class="col-lg-4 col-md-6">
                 <div class="value-item">
                     <i class="fa-solid fa-shield-halved icon-box"></i>
-                    <h4>Thermal Integrity</h4>
+                    <h4>{{vars.mission.thermalIntegrityTitle}}</h4>
                     <p>
-                        We approach every installation as an engineering project.
-                        Precision in air-flow and thermal regulation is our only
-                        acceptable standard.
+                        {{vars.mission.weApproachEveryInstallationAsEngineeringDescription}}
                     </p>
                 </div>
             </div>
@@ -92,11 +90,9 @@
             <div class="col-lg-4 col-md-6">
                 <div class="value-item">
                     <i class="fa-solid fa-microchip icon-box"></i>
-                    <h4>Technical Purity</h4>
+                    <h4>{{vars.mission.technicalPurityTitle}}</h4>
                     <p>
-                        We reject "quick-fix" culture. Our deployments are built
-                        on deep diagnostics, ensuring systems operate at peak
-                        efficiency for years.
+                        {{vars.mission.weRejectQuickFixCultureDeploymentsDescription}}
                     </p>
                 </div>
             </div>
@@ -104,11 +100,9 @@
             <div class="col-lg-4 col-md-12">
                 <div class="value-item">
                     <i class="fa-solid fa-arrow-trend-up icon-box"></i>
-                    <h4>Proactive Stewardship</h4>
+                    <h4>{{vars.mission.proactiveStewardshipTitle}}</h4>
                     <p>
-                        We believe in monitoring rather than repairing. By
-                        identifying variances early, we preserve the longevity
-                        of your home infrastructure.
+                        {{vars.mission.weBelieveMonitoringRatherThanRepairingDescription}}
                     </p>
                 </div>
             </div>
@@ -123,47 +117,47 @@
             <div class="row">
                 <div class="col-12">
                     <div class="team-header">
-                        <span class="sub-label">ENGINEERING LEADERSHIP</span>
-                        <h2>Architects of <br>Climate Integrity.</h2>
+                        <span class="sub-label">{{vars.team.engineeringLeadershipLabel}}</span>
+                        <h2>{{vars.team.architectsTitle}} <br>{{vars.team.climateIntegrityText}}</h2>
                     </div>
                 </div>
             </div>
             <div class="row">
                 <div class="col-lg-6 mb-4 mb-lg-0">
                     <div class="lead-profile">
-                        <img src="./assets/img/marcus-thorne.webp" alt="Marcus Thorne">
-                        <h3>Marcus Thorne</h3>
-                        <span class="role-badge">PRINCIPAL ENGINEER & OWNER</span>
-                        <p>With a background in mechanical architectural design, Marcus treats every residential climate system as a high-performance infrastructure project.</p>
+                        <img src="{{vars.team.marcusThorneImageSrc}}" alt="{{vars.team.marcusThorneImageAlt}}">
+                        <h3>{{vars.team.marcusThorneTitle}}</h3>
+                        <span class="role-badge">{{vars.team.principalEngineerOwnerBadge}}</span>
+                        <p>{{vars.team.withBackgroundMechanicalArchitecturalDesignMarcusDescription}}</p>
                     </div>
                 </div>
                 <div class="col-lg-6">
                     <div class="row">
                         <div class="col-12 mb-4">
                             <div class="ledger-item-card">
-                                <img src="./assets/img/elena-rodriguez.webp" class="ledger-img">
+                                <img src="{{vars.team.elenaRodriguezImageSrc}}" class="ledger-img">
                                 <div class="ledger-info">
-                                    <h4>Elena Rodriguez</h4>
-                                    <span>Director of Operations</span>
-                                    <p>Overseeing regional logistics and fleet management to ensure 25-minute dispatch response times.</p>
+                                    <h4>{{vars.team.elenaRodriguezTitle}}</h4>
+                                    <span>{{vars.team.directorOperationsText}}</span>
+                                    <p>{{vars.team.overseeingRegionalLogisticsFleetManagementEnsureDescription}}</p>
                                 </div>
                             </div>
                             <div class="ledger-item-card">
-                                <img src="./assets/img/marcus-thorne.webp" class="ledger-img">
+                                <img src="{{vars.team.marcusThorneImageSrc2}}" class="ledger-img">
                                 <div class="ledger-info">
-                                    <h4>Marcus Thorne</h4>
-                                    <span>Principal Engineer & Owner</span>
-                                    <p>With a background in mechanical architectural design, Marcus treats every residential climate system as a high-performance infrastructure project.</p>
+                                    <h4>{{vars.team.marcusThorneTitle2}}</h4>
+                                    <span>{{vars.team.principalEngineerOwnerText}}</span>
+                                    <p>{{vars.team.withBackgroundMechanicalArchitecturalDesignMarcusDescription2}}</p>
                                 </div>
                             </div>
                         </div>
                         <div class="col-12">
                             <div class="ledger-item-card">
-                                <img src="./assets/img/david-chen.webp" class="ledger-img">
+                                <img src="{{vars.team.davidChenImageSrc}}" class="ledger-img">
                                 <div class="ledger-info">
-                                    <h4>David Chen</h4>
-                                    <span>Senior Field Specialist</span>
-                                    <p>Expert in precision diagnostics and complex refrigerant trace remediation for luxury systems.</p>
+                                    <h4>{{vars.team.davidChenTitle}}</h4>
+                                    <span>{{vars.team.seniorFieldSpecialistText}}</span>
+                                    <p>{{vars.team.expertPrecisionDiagnosticsComplexRefrigerantTraceDescription}}</p>
                                 </div>
                             </div>
                         </div>
@@ -178,8 +172,8 @@
             <div class="row">
                 <div class="col-lg-4 mb-5 mb-lg-0">
                     <div class="cert-sidebar">
-                        <span>Engineering Standards</span>
-                        <h2>Verified<br>Expertise.</h2>
+                        <span>{{vars.certifications.engineeringStandardsText}}</span>
+                        <h2>{{vars.certifications.verifiedTitle}}<br>{{vars.certifications.expertiseText}}</h2>
                     </div>
                 </div>
                 <div class="col-lg-8">
@@ -187,29 +181,29 @@
                         <div class="col-md-6 mb-4">
                             <div class="cert-card">
                                 <div class="icon-wrapper"><i class="fa-solid fa-award"></i></div>
-                                <h5>NATE Certified</h5>
-                                <p>The gold standard in HVAC technical proficiency. We employ only those who have mastered the mechanics of thermal exchange.</p>
+                                <h5>{{vars.certifications.nateCertifiedTitle}}</h5>
+                                <p>{{vars.certifications.theGoldStandardHvacTechnicalProficiencyDescription}}</p>
                             </div>
                         </div>
                         <div class="col-md-6 mb-4">
                             <div class="cert-card">
                                 <div class="icon-wrapper"><i class="fa-solid fa-shield"></i></div>
-                                <h5>BBB A+ Rated</h5>
-                                <p>Our commitment to operational ethics and client satisfaction remains unblemished over our entire history.</p>
+                                <h5>{{vars.certifications.bbbPlusRatedTitle}}</h5>
+                                <p>{{vars.certifications.ourCommitmentOperationalEthicsClientSatisfactionDescription}}</p>
                             </div>
                         </div>
                         <div class="col-md-6 mb-4">
                             <div class="cert-card">
                                 <div class="icon-wrapper"><i class="fa-solid fa-gears"></i></div>
-                                <h5>Licensed & Bonded</h5>
-                                <p>Fully verified by the Texas Department of Licensing and Regulation, ensuring total compliance and safety.</p>
+                                <h5>{{vars.certifications.licensedBondedTitle}}</h5>
+                                <p>{{vars.certifications.fullyVerifiedTexasDepartmentLicensingRegulationDescription}}</p>
                             </div>
                         </div>
                         <div class="col-md-6 mb-4">
                             <div class="cert-card">
                                 <div class="icon-wrapper"><i class="fa-solid fa-circle-check"></i></div>
-                                <h5>EPA Universal</h5>
-                                <p>Rigorous certification in handling complex refrigerants and environmental safety protocols.</p>
+                                <h5>{{vars.certifications.epaUniversalTitle}}</h5>
+                                <p>{{vars.certifications.rigorousCertificationHandlingComplexRefrigerantsEnvironmentalDescription}}</p>
                             </div>
                         </div>
                     </div>
@@ -223,36 +217,36 @@
             <div class="row align-items-center">
                 <div class="col-lg-6 mb-5 mb-lg-0">
                     <div class="trust-narrative">
-                        <span>The Engineering Standard</span>
-                        <h2>Defined by Precision, <br>Trusted by Design.</h2>
-                        <p>We don’t just repair systems; we engineer solutions that prioritize the longevity and efficiency of your home’s climate infrastructure. Our clients trust us because we provide the clarity, transparency, and technical rigor that modern households demand.</p>
-                        <p>When you choose us, you are choosing a partner dedicated to silent operation, peak performance, and absolute reliability.</p>
+                        <span>{{vars.trust.theEngineeringStandardText}}</span>
+                        <h2>{{vars.trust.definedPrecisionTitle}} <br>{{vars.trust.trustedDesignText}}</h2>
+                        <p>{{vars.trust.weDonTJustRepairSystemsDescription}}</p>
+                        <p>{{vars.trust.whenYouChooseUsYouChoosingDescription}}</p>
                     </div>
                 </div>
                 <div class="col-lg-6">
                     <div class="row">
                         <div class="col-6 mb-4">
                             <div class="metric-item">
-                                <div class="metric-value">25min</div>
-                                <div class="metric-label">Avg. Response Time</div>
+                                <div class="metric-value">{{vars.trust.averageResponseTimeValue}}</div>
+                                <div class="metric-label">{{vars.trust.avgResponseTimeLabel}}</div>
                             </div>
                         </div>
                         <div class="col-6 mb-4">
                             <div class="metric-item">
-                                <div class="metric-value">98%</div>
-                                <div class="metric-label">First-Visit Resolution</div>
+                                <div class="metric-value">{{vars.trust.firstVisitResolutionValue}}</div>
+                                <div class="metric-label">{{vars.trust.firstVisitResolutionLabel}}</div>
                             </div>
                         </div>
                         <div class="col-6 mb-4">
                             <div class="metric-item">
-                                <div class="metric-value">12k+</div>
-                                <div class="metric-label">Systems Optimized</div>
+                                <div class="metric-value">{{vars.trust.systemsOptimizedValue}}</div>
+                                <div class="metric-label">{{vars.trust.systemsOptimizedLabel}}</div>
                             </div>
                         </div>
                         <div class="col-6 mb-4">
                             <div class="metric-item">
-                                <div class="metric-value">24/7</div>
-                                <div class="metric-label">Technical Oversight</div>
+                                <div class="metric-value">{{vars.trust.emergencyAvailabilityValue}}</div>
+                                <div class="metric-label">{{vars.trust.technicalOversightLabel}}</div>
                             </div>
                         </div>
                     </div>
@@ -266,59 +260,59 @@
             <div class="row mb-5">
                 <div class="col-12">
                     <div class="area-header">
-                        <span class="sub-label">OPERATIONAL NETWORK</span>
-                        <h2>Strategic Service <br>Corridors.</h2>
+                        <span class="sub-label">{{vars.serviceHub.operationalNetworkLabel}}</span>
+                        <h2>{{vars.serviceHub.strategicServiceTitle}} <br>{{vars.serviceHub.corridorsText}}</h2>
                     </div>
                 </div>
             </div>
             <div class="row g-0 coverage-ledger">
                 <div class="col-xl-3 col-md-6 city-entry">
-                    <span>Hub 01</span>
-                    <h4>Dallas</h4>
-                    <p>Strategic command center for regional field operations.</p>
+                    <span>{{vars.serviceHub.hub01Text}}</span>
+                    <h4>{{vars.serviceHub.dallasTitle}}</h4>
+                    <p>{{vars.serviceHub.strategicCommandCenterRegionalFieldOperationsDescription}}</p>
                 </div>
                 <div class="col-xl-3 col-md-6 image-entry" style="background-image: url('./assets/img/frisco.webp');">
                     <div class="content-wrap">
-                        <span>Service Node</span>
-                        <h4>Plano</h4>
-                        <p>Residential climate infrastructure support.</p>
+                        <span>{{vars.serviceHub.serviceNodeText}}</span>
+                        <h4>{{vars.serviceHub.planoTitle}}</h4>
+                        <p>{{vars.serviceHub.residentialClimateInfrastructureSupportDescription}}</p>
                     </div>
                 </div>
                 <div class="col-xl-3 col-md-6 image-entry"  style="background-image: url('./assets/img/frisco.webp');">
                     <div class="content-wrap">
-                        <span>Service Node</span>
-                        <h4>Frisco</h4>
-                        <p>Precision thermal monitoring and remediation.</p>
+                        <span>{{vars.serviceHub.serviceNodeText2}}</span>
+                        <h4>{{vars.serviceHub.friscoTitle}}</h4>
+                        <p>{{vars.serviceHub.precisionThermalMonitoringRemediationDescription}}</p>
                     </div>
                 </div>
                 <div class="col-xl-3 col-md-6 city-entry">
-                    <span>Service Node</span>
-                    <h4>Richardson</h4>
-                    <p>Commercial and estate system audits.</p>
+                    <span>{{vars.serviceHub.serviceNodeText3}}</span>
+                    <h4>{{vars.serviceHub.richardsonTitle}}</h4>
+                    <p>{{vars.serviceHub.commercialEstateSystemAuditsDescription}}</p>
                 </div>
                 <div class="col-xl-3 col-md-6 city-entry">
-                    <span>Service Node</span>
-                    <h4>McKinney</h4>
-                    <p>Rapid response climate deployment.</p>
+                    <span>{{vars.serviceHub.serviceNodeText4}}</span>
+                    <h4>{{vars.serviceHub.mckinneyTitle}}</h4>
+                    <p>{{vars.serviceHub.rapidResponseClimateDeploymentDescription}}</p>
                 </div>
                 <div class="col-xl-3 col-md-6 image-entry" style="background-image: url('./assets/img/addison.webp');">
                     <div class="content-wrap">
-                        <span>Service Node</span>
-                        <h4>Addison</h4>
-                        <p>Infrastructure maintenance and diagnostics.</p>
+                        <span>{{vars.serviceHub.serviceNodeText5}}</span>
+                        <h4>{{vars.serviceHub.addisonTitle}}</h4>
+                        <p>{{vars.serviceHub.infrastructureMaintenanceDiagnosticsDescription}}</p>
                     </div>
                 </div>
                 <div class="col-xl-3 col-md-6 image-entry" style="background-image: url('./assets/img/allen.webp');">
                     <div class="content-wrap">
-                        <span>Service Node</span>
-                        <h4>Allen</h4>
-                        <p>Comprehensive engineering support.</p>
+                        <span>{{vars.serviceHub.serviceNodeText6}}</span>
+                        <h4>{{vars.serviceHub.allenTitle}}</h4>
+                        <p>{{vars.serviceHub.comprehensiveEngineeringSupportDescription}}</p>
                     </div>
                 </div>
                 <div class="col-xl-3 col-md-6 city-entry">
-                    <span>Service Node</span>
-                    <h4>Highland Park</h4>
-                    <p>Bespoke luxury climate integration.</p>
+                    <span>{{vars.serviceHub.serviceNodeText7}}</span>
+                    <h4>{{vars.serviceHub.highlandParkTitle}}</h4>
+                    <p>{{vars.serviceHub.bespokeLuxuryClimateIntegrationDescription}}</p>
                 </div>
             </div>
         </div>
@@ -329,9 +323,9 @@
 
       <div class="row justify-content-center text-center mb-5">
         <div class="col-12 col-lg-8">
-          <div class="label mb-2"><i class="fa-solid fa-circle-question me-2"></i>FAQ</div>
-          <h2 class="section-title mb-3">Frequently Asked <span class="highlight">Questions</span></h2>
-          <p class="section-desc mx-auto" style="color: #CBD5E1">Everything you need to know before scheduling your service. If you don't see your question here, just give us a call.</p>
+          <div class="label mb-2"><i class="fa-solid fa-circle-question me-2"></i>{{vars.faq.faqText}}</div>
+          <h2 class="section-title mb-3">{{vars.faq.frequentlyAskedTitle}} <span class="highlight">{{vars.faq.questionsText}}</span></h2>
+          <p class="section-desc mx-auto" style="color: #CBD5E1">{{vars.faq.everythingYouNeedKnowBeforeSchedulingDescription}}</p>
         </div>
       </div>
 
@@ -340,61 +334,61 @@
           
           <div class="item open" onclick="toggleFaq(this)">
             <div class="question">
-              <span>How quickly can you respond to an emergency?</span>
+              <span>{{vars.faq.howQuicklyCanYouRespondEmergencyText}}</span>
               <i class="fa-solid fa-plus"></i>
             </div>
             <div class="answer">
-              We offer 24/7 emergency service and typically arrive within 60 minutes of your call. Our team is standing by day and night, including weekends and holidays.
+              {{vars.faq.weOffer247EmergencyServiceDescription}}
             </div>
           </div>
 
           <div class="item" onclick="toggleFaq(this)">
             <div class="question">
-              <span>Are you licensed and insured?</span>
+              <span>{{vars.faq.areYouLicensedInsuredText}}</span>
               <i class="fa-solid fa-plus"></i>
             </div>
             <div class="answer">
-              Yes, we are fully licensed and insured in all areas we serve. We carry liability insurance and workers' compensation coverage for your complete peace of mind.
+              {{vars.faq.yesFullyLicensedInsuredAllAreasDescription}}
             </div>
           </div>
 
           <div class="item" onclick="toggleFaq(this)">
             <div class="question">
-              <span>What brands of HVAC equipment do you service?</span>
+              <span>{{vars.faq.whatBrandsHvacEquipmentDoYouText}}</span>
               <i class="fa-solid fa-plus"></i>
             </div>
             <div class="answer">
-              We service all major brands including Carrier, Trane, Lennox, Rheem, Goodman, Bryant, and many more. Our technicians are trained on all makes and models.
+              {{vars.faq.weServiceAllMajorBrandsIncludingDescription}}
             </div>
           </div>
 
           <div class="item" onclick="toggleFaq(this)">
             <div class="question">
-              <span>Do you offer financing options?</span>
+              <span>{{vars.faq.doYouOfferFinancingOptionsText}}</span>
               <i class="fa-solid fa-plus"></i>
             </div>
             <div class="answer">
-              Yes, we partner with trusted financing providers to offer flexible payment plans for repairs, replacements, and new installations. Ask us about 0% interest options.
+              {{vars.faq.yesPartnerTrustedFinancingProvidersOfferDescription}}
             </div>
           </div>
 
           <div class="item" onclick="toggleFaq(this)">
             <div class="question">
-              <span>How often should I schedule maintenance?</span>
+              <span>{{vars.faq.howOftenShouldIScheduleMaintenanceText}}</span>
               <i class="fa-solid fa-plus"></i>
             </div>
             <div class="answer">
-              We recommend a seasonal tune-up twice a year  once in the spring for your AC, and once in the fall for your heating system. Our maintenance plans make it easy.
+              {{vars.faq.weRecommendSeasonalTuneUpTwiceDescription}}
             </div>
           </div>
 
           <div class="item" onclick="toggleFaq(this)">
             <div class="question">
-              <span>Do you provide free estimates?</span>
+              <span>{{vars.faq.doYouProvideFreeEstimatesText}}</span>
               <i class="fa-solid fa-plus"></i>
             </div>
             <div class="answer">
-              Absolutely. We offer free, no-obligation estimates for all repairs, replacements, and new installations. We'll assess your system and provide a clear, upfront price.
+              {{vars.faq.absolutelyOfferFreeNoObligationEstimatesDescription}}
             </div>
           </div>
 
@@ -405,12 +399,12 @@
         <div class="col-12 col-lg-8">
           <div class="footer-cta">
             <p class="mb-2">
-              <i class="fa-solid fa-comments" style="color: var(--secondary-color); margin-right:0.5rem;"></i> Still have questions? We're here to help.
+              <i class="fa-solid fa-comments" style="color: var(--secondary-color); margin-right:0.5rem;"></i> {{vars.faq.stillHaveQuestionsReHereHelpText}}
             </p>
             <p style="font-size: 18px; color: #94A3B8; margin-bottom: 1.2rem;">
-              Our friendly team is ready to answer any question you have  no pressure, just honest advice.
+              {{vars.faq.ourFriendlyTeamReadyAnswerAnyDescription}}
             </p>
-            <a href="#" class="btn-expert"><i class="fa-solid fa-phone me-2"></i>Talk to an Expert</a>
+            <a href="#" class="btn-expert"><i class="fa-solid fa-phone me-2"></i>{{vars.faq.talkExpertText}}</a>
           </div>
         </div>
       </div>
@@ -423,9 +417,9 @@
 
       <div class="row justify-content-center text-center mb-5">
         <div class="col-12 col-lg-8">
-          <div class="label mb-2"><i class="fa-solid fa-calendar-days me-2"></i>Get Started</div>
-          <h2 class="section-title mb-3">Request Service <span class="highlight">Today</span></h2>
-          <p class="section-desc mx-auto" style="color: var(--text-muted); max-width: 580px;">Book online or call us now  we're ready to help.</p>
+          <div class="label mb-2"><i class="fa-solid fa-calendar-days me-2"></i>{{vars.contact.getStartedText}}</div>
+          <h2 class="section-title mb-3">{{vars.contact.requestServiceTitle}} <span class="highlight">{{vars.contact.todayText}}</span></h2>
+          <p class="section-desc mx-auto" style="color: var(--text-muted); max-width: 580px;">{{vars.contact.bookOnlineCallUsNowReDescription}}</p>
         </div>
       </div>
 
@@ -435,17 +429,17 @@
             <div class="col-12 mb-4">
               <div class="card">
                 <div class="icon-box"><i class="fa-solid fa-calendar-check"></i></div>
-                <h5>Book Online</h5>
-                <p>Schedule your service instantly using our online booking system. Choose a time that works best for you.</p>
-                <a href="#" class="btn-action-primary"><i class="fa-solid fa-calendar-days me-2"></i>Book Service</a>
+                <h5>{{vars.contact.bookOnlineTitle}}</h5>
+                <p>{{vars.contact.scheduleServiceInstantlyUsingOnlineBookingDescription}}</p>
+                <a href="#" class="btn-action-primary"><i class="fa-solid fa-calendar-days me-2"></i>{{vars.contact.bookServiceText}}</a>
               </div>
             </div>
             <div class="col-12">
               <div class="card">
                 <div class="icon-box"><i class="fa-solid fa-phone-volume"></i></div>
-                <h5>Call Us Now</h5>
-                <p>Speak directly with one of our friendly HVAC specialists. We're available 24/7 for emergencies.</p>
-                <a href="#" class="btn-action-secondary"><i class="fa-solid fa-phone me-2"></i>(555) 123-4567</a>
+                <h5>{{vars.contact.callUsNowTitle}}</h5>
+                <p>{{vars.contact.speakDirectlyOneFriendlyHvacSpecialistsDescription}}</p>
+                <a href="#" class="btn-action-secondary"><i class="fa-solid fa-phone me-2"></i>{{vars.contact.phoneNumberText}}</a>
               </div>
             </div>
           </div>
@@ -453,33 +447,33 @@
 
         <div class="col-12 col-lg-6 mb-4">
           <div class="form-wrapper">
-            <h5><i class="fa-solid fa-pen-to-square me-2" style="color: #0F3D5E;"></i>Quick Service Request</h5>
+            <h5><i class="fa-solid fa-pen-to-square me-2" style="color: #0F3D5E;"></i>{{vars.contact.quickServiceRequestText}}</h5>
             <form>
               <div class="row">
-                <div class="col-12 mb-3"><input type="text" class="input-field" placeholder="Full Name"></div>
-                <div class="col-12 mb-3"><input type="tel" class="input-field" placeholder="Phone Number"></div>
-                <div class="col-12 mb-3"><input type="email" class="input-field" placeholder="Email Address"></div>
+                <div class="col-12 mb-3"><input type="text" class="input-field" placeholder="{{vars.contact.fullNamePlaceholder}}"></div>
+                <div class="col-12 mb-3"><input type="tel" class="input-field" placeholder="{{vars.contact.phoneNumberPlaceholder}}"></div>
+                <div class="col-12 mb-3"><input type="email" class="input-field" placeholder="{{vars.contact.emailAddressPlaceholder}}"></div>
                 <div class="col-12 mb-3">
                   <select class="select-field">
-                    <option value="" selected disabled>Select Service Type</option>
-                    <option value="ac-repair">AC Repair</option>
-                    <option value="heating-repair">Heating Repair</option>
-                    <option value="emergency">Emergency Service</option>
-                    <option value="maintenance">Maintenance Plan</option>
-                    <option value="installation">New Installation</option>
-                    <option value="duct-cleaning">Duct Cleaning</option>
+                    <option value="" selected disabled>{{vars.contact.selectServiceTypeOption}}</option>
+                    <option value="ac-repair">{{vars.contact.acRepairOption}}</option>
+                    <option value="heating-repair">{{vars.contact.heatingRepairOption}}</option>
+                    <option value="emergency">{{vars.contact.emergencyServiceOption}}</option>
+                    <option value="maintenance">{{vars.contact.maintenancePlanOption}}</option>
+                    <option value="installation">{{vars.contact.newInstallationOption}}</option>
+                    <option value="duct-cleaning">{{vars.contact.ductCleaningOption}}</option>
                   </select>
                 </div>
                 <div class="col-12 mb-3">
-                  <textarea class="input-field" rows="2" placeholder="Brief description of your issue (optional)"></textarea>
+                  <textarea class="input-field" rows="2" placeholder="{{vars.contact.briefDescriptionIssueOptionalPlaceholder}}"></textarea>
                 </div>
-                <div class="col-12 mb-3"><button type="submit" class="btn-submit"><i class="fa-solid fa-paper-plane me-2"></i>Submit Request</button></div>
+                <div class="col-12 mb-3"><button type="submit" class="btn-submit"><i class="fa-solid fa-paper-plane me-2"></i>{{vars.contact.submitRequestText}}</button></div>
               </div>
             </form>
             <div class="trust-footer">
-              <span><i class="fa-solid fa-shield-halved"></i> Licensed &amp; Insured</span>
-              <span><i class="fa-solid fa-star"></i> 5-Star Rated</span>
-              <span><i class="fa-solid fa-clock"></i> 24/7 Support</span>
+              <span><i class="fa-solid fa-shield-halved"></i> {{vars.contact.licensedAmpInsuredText}}</span>
+              <span><i class="fa-solid fa-star"></i> {{vars.contact.fiveStarRatedBadgeText}}</span>
+              <span><i class="fa-solid fa-clock"></i> {{vars.contact.supportAvailabilityText}}</span>
             </div>
           </div>
         </div>
@@ -501,5 +495,6 @@
             element.classList.toggle('open');
         }
     </script>
+  <script src="script.js" data-json="about_content.json"></script>
 </body>
 </html>

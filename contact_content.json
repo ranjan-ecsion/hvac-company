@@ -1,0 +1,89 @@
+{
+  "vars": {
+    "site": {
+      "title": "Contact"
+    },
+    "hero": {
+      "climateCommandCenterText": "Climate Command Center",
+      "precisionClimateTitle": "Precision Climate",
+      "serviceDispatchText": "Service Dispatch.",
+      "donTLetSystemDowntimeImpactDescription": "Don't let system downtime impact your comfort. Our team of certified HVAC technicians is ready to deploy for diagnostics, precision tune-ups, or full system overhauls. Provide your details below, and our dispatch desk will confirm your window immediately.",
+      "initiateServiceRequestText": "Initiate Service Request",
+      "fullNamePlaceholder": "Full Name",
+      "phoneNumberPlaceholder": "Phone Number",
+      "propertyAddressPlaceholder": "Property Address",
+      "selectServiceEmergencyRepairOption": "Select Service: Emergency Repair",
+      "selectServiceAnnualMaintenanceOption": "Select Service: Annual Maintenance",
+      "selectServiceSystemInstallationOption": "Select Service: System Installation",
+      "authorizeDispatchButtonText": "Authorize Dispatch"
+    },
+    "intake": {
+      "logisticsDispatchTitle": "Logistics Dispatch",
+      "completeIntakeLedgerBelowCommandDeskDescription": "Complete the intake ledger below. Our command desk will process your requirements and coordinate your deployment window.",
+      "fullNameLabel": "Full Name",
+      "johnDoePlaceholder": "John Doe",
+      "contactNumberLabel": "Contact Number",
+      "propertyAddressLabel": "Property Address",
+      "streetAddressCityStatePlaceholder": "Street Address, City, State",
+      "serviceClassificationLabel": "Service Classification",
+      "emergencyCoolingFailureOption": "Emergency Cooling Failure",
+      "annualCalibrationTuneUpOption": "Annual Calibration Tune-Up",
+      "heatingDiagnosticsOption": "Heating Diagnostics",
+      "newSystemInstallationOption": "New System Installation",
+      "structuralNotesLabel": "Structural Notes",
+      "detailAnySpecificMechanicalIssuesObservationsPlaceholder": "Detail any specific mechanical issues or observations...",
+      "authorizeDispatchButtonText2": "Authorize Dispatch",
+      "dispatchPhonePlaceholder": "(555) 000-0000"
+    },
+    "profile": {
+      "corporateIdentityText": "Corporate Identity",
+      "foundationsTitle": "Foundations of",
+      "climateEngineeringText": "Climate Engineering.",
+      "rootedStrictly01ImageSrc": "./assets/img/rooted_strictly_01.webp",
+      "legacyPrecisionTitle": "Legacy of Precision",
+      "foundedPrinciplesMechanicalIntegrityFirmHasDescription": "Founded on the principles of mechanical integrity, our firm has served the regional community for over two decades. We bridge the gap between high-end architectural design and rigorous climate system performance.",
+      "rootedStrictlyImageSrc": "./assets/img/rooted_strictly.webp",
+      "engineeringPhilosophyTitle": "Engineering Philosophy",
+      "weBelieveClimateControlShouldBeDescription": "We believe climate control should be silent, invisible, and flawless. Our commitment to NATE-certified excellence ensures that every installation maintains the highest aesthetic and thermal standards for your estate."
+    },
+    "schedule": {
+      "operationalScheduleText": "Operational Schedule",
+      "dispatchDeskStatusTitle": "Dispatch Desk Status.",
+      "standardLogisticsLabel": "Standard Logistics",
+      "weekendSupportLabel": "Weekend Support",
+      "emergencyResponseLabel": "Emergency Response",
+      "regionalCoverageLabel": "Regional Coverage",
+      "statewideInfrastructureText": "Statewide Infrastructure",
+      "weekdayHoursText": "08:00 – 18:00 (Mon–Fri)",
+      "weekendHoursText": "09:00 – 14:00 (Sat–Sun)",
+      "emergencyResponseHoursText": "24 / 7 / 365 Active"
+    },
+    "territory": {
+      "operationalReachText": "Operational Reach",
+      "regionalTitle": "Regional",
+      "commandZonesText": "Command Zones.",
+      "metropolitanImageSrc": "./assets/img/metropolitan.webp",
+      "metropolitanHubImageAlt": "Metropolitan Hub",
+      "metropolitanTitle": "Metropolitan",
+      "highDensityClimateInfrastructureManagementDowntownDescription": "High-density climate infrastructure management for downtown estates.",
+      "northernHeightsImageSrc": "./assets/img/northern_heights.webp",
+      "northernHeightsImageAlt": "Northern Heights",
+      "northernHeightsTitle": "Northern Heights",
+      "specializedThermalDiagnosticsHillsideArchitecturalAssetsDescription": "Specialized thermal diagnostics for hillside architectural assets.",
+      "easternCorridorImageSrc": "./assets/img/eastern-corridor.webp",
+      "easternCorridorImageAlt": "Eastern Corridor",
+      "easternCorridorTitle": "Eastern Corridor",
+      "proactiveMaintenanceRapidResponseSuburbanLuxuryDescription": "Proactive maintenance and rapid response for suburban luxury complexes.",
+      "coastalReachImageSrc": "./assets/img/coastal-reach.webp",
+      "coastalReachImageAlt": "Coastal Reach",
+      "coastalReachTitle": "Coastal Reach",
+      "environmentalMitigationClimateControlShorelinePropertiesDescription": "Environmental mitigation and climate control for shoreline properties."
+    },
+    "map": {
+      "serviceTerritoryText": "Service Territory",
+      "regionalTitle2": "Regional",
+      "dispatchReachText": "Dispatch Reach.",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d238133.01826071987!2d78.94222998348347!3d21.16122736173079!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd4c0a5a337192f%3A0x8673a5a40a83a005!2sNagpur%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1717676767676!5m2!1sen!2sin"
+    }
+  }
+}

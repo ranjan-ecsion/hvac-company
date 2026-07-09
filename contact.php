@@ -4,7 +4,7 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact</title>
+    <title>{{vars.site.title}}</title>
        <link rel="stylesheet" href="initial_style.css">
     <link rel="stylesheet" href="theme.css">
 
@@ -18,26 +18,26 @@
             
             <!-- Left: HVAC Authority Copy -->
             <div class="contact-copy">
-                <span>Climate Command Center</span>
-                <h1>Precision Climate <br>Service Dispatch.</h1>
-                <p>Don't let system downtime impact your comfort. Our team of certified HVAC technicians is ready to deploy for diagnostics, precision tune-ups, or full system overhauls. Provide your details below, and our dispatch desk will confirm your window immediately.</p>
+                <span>{{vars.hero.climateCommandCenterText}}</span>
+                <h1>{{vars.hero.precisionClimateTitle}} <br>{{vars.hero.serviceDispatchText}}</h1>
+                <p>{{vars.hero.donTLetSystemDowntimeImpactDescription}}</p>
             </div>
 
             <!-- Right: Integrated Form -->
             <div class="intake-portal">
-                <span class="portal-header">Initiate Service Request</span>
+                <span class="portal-header">{{vars.hero.initiateServiceRequestText}}</span>
                 <form>
                     <div class="portal-row">
-                        <input type="text" class="input-field" placeholder="Full Name">
-                        <input type="tel" class="input-field" placeholder="Phone Number">
+                        <input type="text" class="input-field" placeholder="{{vars.hero.fullNamePlaceholder}}">
+                        <input type="tel" class="input-field" placeholder="{{vars.hero.phoneNumberPlaceholder}}">
                     </div>
-                    <input type="text" class="input-field" placeholder="Property Address" style="margin-bottom: 20px; width: 100%;">
+                    <input type="text" class="input-field" placeholder="{{vars.hero.propertyAddressPlaceholder}}" style="margin-bottom: 20px; width: 100%;">
                     <select class="input-field" style="margin-bottom: 20px; width: 100%;">
-                        <option>Select Service: Emergency Repair</option>
-                        <option>Select Service: Annual Maintenance</option>
-                        <option>Select Service: System Installation</option>
+                        <option>{{vars.hero.selectServiceEmergencyRepairOption}}</option>
+                        <option>{{vars.hero.selectServiceAnnualMaintenanceOption}}</option>
+                        <option>{{vars.hero.selectServiceSystemInstallationOption}}</option>
                     </select>
-                    <button type="submit" class="submit-btn">Authorize Dispatch</button>
+                    <button type="submit" class="submit-btn">{{vars.hero.authorizeDispatchButtonText}}</button>
                 </form>
             </div>
 
@@ -48,44 +48,44 @@
     <div class="container-md">
         
         <div class="intake-header">
-            <h2>Logistics Dispatch</h2>
-            <p>Complete the intake ledger below. Our command desk will process your requirements and coordinate your deployment window.</p>
+            <h2>{{vars.intake.logisticsDispatchTitle}}</h2>
+            <p>{{vars.intake.completeIntakeLedgerBelowCommandDeskDescription}}</p>
         </div>
 
         <div class="intake-ledger-box">
             <form>
                 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px;">
                     <div class="input-group">
-                        <label>Full Name</label>
-                        <input type="text" class="input-field" placeholder="John Doe">
+                        <label>{{vars.intake.fullNameLabel}}</label>
+                        <input type="text" class="input-field" placeholder="{{vars.intake.johnDoePlaceholder}}">
                     </div>
                     <div class="input-group">
-                        <label>Contact Number</label>
-                        <input type="tel" class="input-field" placeholder="(555) 000-0000">
+                        <label>{{vars.intake.contactNumberLabel}}</label>
+                        <input type="tel" class="input-field" placeholder="{{vars.intake.dispatchPhonePlaceholder}}">
                     </div>
                 </div>
 
                 <div class="input-group">
-                    <label>Property Address</label>
-                    <input type="text" class="input-field" placeholder="Street Address, City, State">
+                    <label>{{vars.intake.propertyAddressLabel}}</label>
+                    <input type="text" class="input-field" placeholder="{{vars.intake.streetAddressCityStatePlaceholder}}">
                 </div>
 
                 <div class="input-group">
-                    <label>Service Classification</label>
+                    <label>{{vars.intake.serviceClassificationLabel}}</label>
                     <select class="input-field">
-                        <option>Emergency Cooling Failure</option>
-                        <option>Annual Calibration Tune-Up</option>
-                        <option>Heating Diagnostics</option>
-                        <option>New System Installation</option>
+                        <option>{{vars.intake.emergencyCoolingFailureOption}}</option>
+                        <option>{{vars.intake.annualCalibrationTuneUpOption}}</option>
+                        <option>{{vars.intake.heatingDiagnosticsOption}}</option>
+                        <option>{{vars.intake.newSystemInstallationOption}}</option>
                     </select>
                 </div>
 
                 <div class="input-group">
-                    <label>Structural Notes</label>
-                    <input type="text" class="input-field" placeholder="Detail any specific mechanical issues or observations...">
+                    <label>{{vars.intake.structuralNotesLabel}}</label>
+                    <input type="text" class="input-field" placeholder="{{vars.intake.detailAnySpecificMechanicalIssuesObservationsPlaceholder}}">
                 </div>
 
-                <button type="submit" class="submit-trigger">Authorize Dispatch</button>
+                <button type="submit" class="submit-trigger">{{vars.intake.authorizeDispatchButtonText2}}</button>
             </form>
         </div>
 
@@ -96,8 +96,8 @@
     <div class="container">
         
         <div class="profile-header">
-            <span>Corporate Identity</span>
-            <h2>Foundations of <br>Climate Engineering.</h2>
+            <span>{{vars.profile.corporateIdentityText}}</span>
+            <h2>{{vars.profile.foundationsTitle}} <br>{{vars.profile.climateEngineeringText}}</h2>
         </div>
 
         <div class="profile-grid">
@@ -106,19 +106,19 @@
 
 
             <div class="profile-panel">
-                <img src="./assets/img/rooted_strictly_01.webp">
+                <img src="{{vars.profile.rootedStrictly01ImageSrc}}">
                 <div class="content-layer">
-                    <h3>Legacy of Precision</h3>
-                    <p>Founded on the principles of mechanical integrity, our firm has served the regional community for over two decades. We bridge the gap between high-end architectural design and rigorous climate system performance.</p>
+                    <h3>{{vars.profile.legacyPrecisionTitle}}</h3>
+                    <p>{{vars.profile.foundedPrinciplesMechanicalIntegrityFirmHasDescription}}</p>
                 </div>
             </div>
 
             <!-- Panel 02: Values -->
             <div class="profile-panel">
-                <img src="./assets/img/rooted_strictly.webp">
+                <img src="{{vars.profile.rootedStrictlyImageSrc}}">
                 <div class="content-layer">
-                    <h3>Engineering Philosophy</h3>
-                    <p>We believe climate control should be silent, invisible, and flawless. Our commitment to NATE-certified excellence ensures that every installation maintains the highest aesthetic and thermal standards for your estate.</p>
+                    <h3>{{vars.profile.engineeringPhilosophyTitle}}</h3>
+                    <p>{{vars.profile.weBelieveClimateControlShouldBeDescription}}</p>
                 </div>
             </div>
 
@@ -130,30 +130,30 @@
     <div class="container">
         
         <div class="ledger-header">
-            <span>Operational Schedule</span>
-            <h2>Dispatch Desk Status.</h2>
+            <span>{{vars.schedule.operationalScheduleText}}</span>
+            <h2>{{vars.schedule.dispatchDeskStatusTitle}}</h2>
         </div>
 
         <div class="precision-matrix">
             
             <div class="matrix-row">
-                <div class="matrix-label">Standard Logistics</div>
-                <div class="matrix-value">08:00 – 18:00 (Mon–Fri)</div>
+                <div class="matrix-label">{{vars.schedule.standardLogisticsLabel}}</div>
+                <div class="matrix-value">{{vars.schedule.weekdayHoursText}}</div>
             </div>
 
             <div class="matrix-row">
-                <div class="matrix-label">Weekend Support</div>
-                <div class="matrix-value">09:00 – 14:00 (Sat–Sun)</div>
+                <div class="matrix-label">{{vars.schedule.weekendSupportLabel}}</div>
+                <div class="matrix-value">{{vars.schedule.weekendHoursText}}</div>
             </div>
 
             <div class="matrix-row">
-                <div class="matrix-label">Emergency Response</div>
-                <div class="matrix-value">24 / 7 / 365 Active</div>
+                <div class="matrix-label">{{vars.schedule.emergencyResponseLabel}}</div>
+                <div class="matrix-value">{{vars.schedule.emergencyResponseHoursText}}</div>
             </div>
 
             <div class="matrix-row">
-                <div class="matrix-label">Regional Coverage</div>
-                <div class="matrix-value">Statewide Infrastructure</div>
+                <div class="matrix-label">{{vars.schedule.regionalCoverageLabel}}</div>
+                <div class="matrix-value">{{vars.schedule.statewideInfrastructureText}}</div>
             </div>
 
         </div>
@@ -164,41 +164,41 @@
     <div class="container">
         
         <div class="territory-header">
-            <span>Operational Reach</span>
-            <h2>Regional <br>Command Zones.</h2>
+            <span>{{vars.territory.operationalReachText}}</span>
+            <h2>{{vars.territory.regionalTitle}} <br>{{vars.territory.commandZonesText}}</h2>
         </div>
 
         <div class="territory-visual-grid">
             
             <div class="zone-visual-card">
-                <img src="./assets/img/metropolitan.webp" alt="Metropolitan Hub">
+                <img src="{{vars.territory.metropolitanImageSrc}}" alt="{{vars.territory.metropolitanHubImageAlt}}">
                 <div class="zone-content">
-                    <h3>Metropolitan</h3>
-                    <p>High-density climate infrastructure management for downtown estates.</p>
+                    <h3>{{vars.territory.metropolitanTitle}}</h3>
+                    <p>{{vars.territory.highDensityClimateInfrastructureManagementDowntownDescription}}</p>
                 </div>
             </div>
 
             <div class="zone-visual-card">
-                <img src="./assets/img/northern_heights.webp" alt="Northern Heights">
+                <img src="{{vars.territory.northernHeightsImageSrc}}" alt="{{vars.territory.northernHeightsImageAlt}}">
                 <div class="zone-content">
-                    <h3>Northern Heights</h3>
-                    <p>Specialized thermal diagnostics for hillside architectural assets.</p>
+                    <h3>{{vars.territory.northernHeightsTitle}}</h3>
+                    <p>{{vars.territory.specializedThermalDiagnosticsHillsideArchitecturalAssetsDescription}}</p>
                 </div>
             </div>
 
             <div class="zone-visual-card">
-                <img src="./assets/img/eastern-corridor.webp" alt="Eastern Corridor">
+                <img src="{{vars.territory.easternCorridorImageSrc}}" alt="{{vars.territory.easternCorridorImageAlt}}">
                 <div class="zone-content">
-                    <h3>Eastern Corridor</h3>
-                    <p>Proactive maintenance and rapid response for suburban luxury complexes.</p>
+                    <h3>{{vars.territory.easternCorridorTitle}}</h3>
+                    <p>{{vars.territory.proactiveMaintenanceRapidResponseSuburbanLuxuryDescription}}</p>
                 </div>
             </div>
 
             <div class="zone-visual-card">
-                <img src="./assets/img/coastal-reach.webp" alt="Coastal Reach">
+                <img src="{{vars.territory.coastalReachImageSrc}}" alt="{{vars.territory.coastalReachImageAlt}}">
                 <div class="zone-content">
-                    <h3>Coastal Reach</h3>
-                    <p>Environmental mitigation and climate control for shoreline properties.</p>
+                    <h3>{{vars.territory.coastalReachTitle}}</h3>
+                    <p>{{vars.territory.environmentalMitigationClimateControlShorelinePropertiesDescription}}</p>
                 </div>
             </div>
 
@@ -210,8 +210,8 @@
     <div class="container">
         
         <div class="map-header">
-            <span>Service Territory</span>
-            <h2>Regional <br>Dispatch Reach.</h2>
+            <span>{{vars.map.serviceTerritoryText}}</span>
+            <h2>{{vars.map.regionalTitle2}} <br>{{vars.map.dispatchReachText}}</h2>
         </div>
 
         <div class="map-container">
@@ -223,7 +223,7 @@
                 4. Copy the HTML iframe code and paste it below.
             -->
             <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d238133.01826071987!2d78.94222998348347!3d21.16122736173079!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd4c0a5a337192f%3A0x8673a5a40a83a005!2sNagpur%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1717676767676!5m2!1sen!2sin" 
+                src="{{vars.map.mapEmbedUrl}}" 
                 allowfullscreen="" 
                 loading="lazy">
             </iframe>
@@ -235,5 +235,6 @@
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
+  <script src="script.js" data-json="contact_content.json"></script>
 </body>
 </html>
