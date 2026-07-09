@@ -1,0 +1,360 @@
+{
+  "vars": {
+    "site": {
+      "title": "Premium AC Repair Service Page"
+    },
+    "breadcrumb": {
+      "homeLabel": "Home",
+      "homeUrl": "index.php",
+      "servicesLabel": "Services",
+      "servicesUrl": "services.php",
+      "current": "AC Repair"
+    },
+    "hero": {
+      "badge": "24/7 Emergency Service Available",
+      "titleLine1": "Expert AC Repair.",
+      "titleLine2": "Lasting Comfort.",
+      "description": "Fast diagnostics, honest options, and precision cooling repairs performed by certified technicians dedicated to keeping your home perfectly balanced all year round.",
+      "primaryButton": {
+        "text": "Request Service",
+        "url": "#"
+      },
+      "secondaryButton": {
+        "text": "Call Now",
+        "url": "#"
+      },
+      "socialProof": {
+        "strong": "5.0 out of 2,000+",
+        "text": "verified local reviews"
+      },
+      "image": {
+        "src": "./assets/img/AC-repair.webp",
+        "alt": "HVAC Services"
+      }
+    },
+    "trust": {
+      "eyebrow": "Elite Standard Integration",
+      "heading": "Certified Performance Metrics",
+      "badges": [
+        "NATE Certified",
+        "EPA Compliant",
+        "ASHRAE Member",
+        "OEM Spec Calibration"
+      ],
+      "rating": "4.9 Rating",
+      "benchmark": "Verified Quality Benchmark"
+    },
+    "diagnostics": {
+      "badge": "System Diagnostics & Care",
+      "titleLine1": "Engineered to Correct.",
+      "titleLine2": "Built to Protect.",
+      "descriptionTop": "An air conditioning failure goes beyond a temporary thermal spike. Left unchecked, it introduces structural humidity issues, compromises your indoor air quality metrics, and causes immediate spikes in your electrical utility costs.",
+      "descriptionBottom": "Our NATE-certified service technicians do not offer temporary patches. We perform deep thermal audits to rectify core system friction, ensuring pristine performance recovery that safeguards your investment.",
+      "ledgerTitle": "Critical Performance Gaps We Resolve:",
+      "gaps": [
+        "Warm Airflow & Cycling",
+        "Spiking Utility Expenses",
+        "Frozen Evaporator Coils",
+        "Architectural Leaks"
+      ],
+      "protocol": {
+        "title": "What Our Elite AC Repair Protocol Includes",
+        "description": "Every service call includes a fully documented multi-point technical restoration process.",
+        "cards": [
+          {
+            "number": "01",
+            "title": "Advanced Diagnostics",
+            "description": "We deploy precise sensory instruments to screen electrical panels, refrigerant scales, and motor outputs for hidden performance gaps."
+          },
+          {
+            "number": "02",
+            "title": "Refrigerant Optimization",
+            "description": "Leak screening, structural sealing, and exact recharging protocols adhering to environmental protection mandates."
+          },
+          {
+            "number": "03",
+            "title": "Airflow & Coil Tuning",
+            "description": "Decontaminating evaporator coils and blower fans to lower internal component strain and deliver allergen-free air quality."
+          },
+          {
+            "number": "04",
+            "title": "Component Validation",
+            "description": "Replacement of failing capacitors, contactors, or fan motors using strictly authentic OEM parts backed by structural warranties."
+          }
+        ]
+      }
+    },
+    "advantages": {
+      "eyebrow": "Strategic Value",
+      "titleLine1": "The Advantages Of",
+      "titleLine2": "Professional Intervention.",
+      "description": "Entrusting your thermal management infrastructure to certified engineers avoids the liabilities of amateur fixes while maximizing measurable performance returns.",
+      "cards": [
+        {
+          "title": "Validated Asset Protection",
+          "description": "Amateur technical tinkering nullifies standard structural manufacturer warranties. Professional intervention ensures legal coverage parameters are fully preserved."
+        },
+        {
+          "title": "Optimized Energy Metrics",
+          "description": "Precise calibration restores optimal aerodynamic and electrical thermodynamic pathways, systematically reducing daily consumption metrics and overhead bill rates."
+        },
+        {
+          "title": "Extended Lifecycle Curves",
+          "description": "Resolving micro-frictions within mechanical components mitigates structural compression strain, effectively forestalling premature capital system failure expenditures."
+        },
+        {
+          "title": "Atmospheric Humidity Control",
+          "description": "Accurate airflow testing targets ambient humidity parameters, filtering airborne micro-allergens and securing indoor comfort levels cleanly and reliably."
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "Execution Roadmap",
+      "titleLine1": "Our Restoration",
+      "titleLine2": "Process Protocol.",
+      "description": "A highly methodical four-stage operational sequence engineered to pinpoint inefficiencies, deploy corrective fixes, and verify system integrity metrics.",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Thermal Screening",
+          "description": "Our diagnostic specialists run deep electrical analysis, airflow static tracking, and precision thermal mapping to extract true fault points."
+        },
+        {
+          "number": "02",
+          "title": "Transparent Scope",
+          "description": "Before unsealing any line, we deliver an itemized digital breakdown of performance friction matrices alongside absolute fixed-cost clearing rates."
+        },
+        {
+          "number": "03",
+          "title": "Precision Calibration",
+          "description": "Certified field engineers execute corrections leveraging strictly authentic OEM parts, balancing lines according to structural specifications."
+        },
+        {
+          "number": "04",
+          "title": "Validation Clearance",
+          "description": "We finalize operations with a strict multi-point stress test, officially updating system logs and re-activating structural warranty coverage parameters."
+        }
+      ]
+    },
+    "whyChoose": {
+      "label": "Why Choose Us",
+      "title": "Built on Trust &",
+      "highlight": "Expertise",
+      "lead": "We're not just HVAC technicians - we're your neighbors.",
+      "description": "Every job is backed by honesty, skill, and a genuine commitment to your comfort. We've earned the trust of thousands of homeowners through consistent, reliable service.",
+      "ratingText": "4.9 / 5.0 - 2,000+ Reviews",
+      "ratingSubtext": "Join our family of satisfied customers",
+      "buttonText": "Read Reviews",
+      "buttonLink": "#",
+      "features": [
+        {
+          "title": "Experienced Techs",
+          "description": "Certified, trained, and ready for any HVAC challenge."
+        },
+        {
+          "title": "Honest & Transparent",
+          "description": "No hidden fees, no upsells - just honest advice."
+        },
+        {
+          "title": "Fast Response",
+          "description": "We arrive quickly, diagnose fast, and fix it right."
+        },
+        {
+          "title": "Licensed & Insured",
+          "description": "Full protection for your peace of mind."
+        },
+        {
+          "title": "24/7 Support",
+          "description": "Emergency help anytime - day or night."
+        },
+        {
+          "title": "Long-Term Comfort",
+          "description": "We ensure your system runs efficiently for years."
+        }
+      ]
+    },
+    "decision": {
+      "eyebrow": "Capital Asset Allocation",
+      "titleLine1": "Sustenance Matrix:",
+      "titleLine2": "Repair Versus Replacement.",
+      "description": "An analytical framework designed to weigh immediate restoration parameters against long-term operational efficiency cycles.",
+      "options": [
+        {
+          "badge": "Option Alpha",
+          "title": "Targeted Optimization",
+          "subtitle": "Best suited for structurally sound systems under 10 years old.",
+          "metrics": [
+            {
+              "label": "The 50% Asset Rule:",
+              "text": "Current restoration quote scales below 50% of total new hardware system procurement value."
+            },
+            {
+              "label": "Lifecycle Standing:",
+              "text": "Mechanical architecture remains comfortably inside its predictable primary lifecycle envelope."
+            },
+            {
+              "label": "Isolated Friction:",
+              "text": "Malfunctions are strictly confined to individual modular components (e.g., a single fan motor or relay swap)."
+            },
+            {
+              "label": "Efficiency Stability:",
+              "text": "Overall energy consumption metrics match baseline ratings without constant spike trends."
+            }
+          ]
+        },
+        {
+          "badge": "Option Beta",
+          "title": "Capital Lifecycle Re-entry",
+          "subtitle": "Advised when chronic operational degradation breaches safety or cost baselines.",
+          "metrics": [
+            {
+              "label": "Compounding Overhead:",
+              "text": "Frequency of localized repair callouts begins to eclipse the capitalized amortization of new units."
+            },
+            {
+              "label": "Advanced Material Aging:",
+              "text": "Systems tracking beyond a 12-15 year operational threshold face structural component scarcity."
+            },
+            {
+              "label": "SEER2 Efficiency Deficits:",
+              "text": "Existing units lock you into outdated power draws, whereas modern systems deliver immediate 30%+ energy reductions."
+            },
+            {
+              "label": "Core Structural Faults:",
+              "text": "Major core component failures (like a ruptured heat exchanger or frozen compressor block) that break system integrity."
+            }
+          ]
+        }
+      ]
+    },
+    "testimonials": {
+      "label": "Testimonials",
+      "title": "What Our Customers",
+      "highlight": "Say About Us",
+      "description": "Real reviews from real homeowners. We take pride in every job, and our customers feel the difference.",
+      "cards": [
+        {
+          "quote": "\"The technician arrived on time, explained everything clearly, and had our AC running perfectly in under an hour. Professional from start to finish.\"",
+          "avatar": {
+            "src": "https://ui-avatars.com/api/?name=Sarah+Mitchell&background=random&size=48",
+            "alt": "Sarah"
+          },
+          "name": "Sarah Mitchell",
+          "location": "Austin, TX"
+        },
+        {
+          "quote": "\"We've used them for both repairs and maintenance. Honest pricing, no upsells, and they actually care about keeping our system efficient.\"",
+          "avatar": {
+            "src": "https://ui-avatars.com/api/?name=James+Carter&background=random&size=48",
+            "alt": "James"
+          },
+          "name": "James Carter",
+          "location": "Denver, CO"
+        },
+        {
+          "quote": "\"Our furnace went out on the coldest night of the year. They came within an hour, fixed it quickly, and charged a fair price. Absolute lifesavers.\"",
+          "avatar": {
+            "src": "https://ui-avatars.com/api/?name=Emily+Wong&background=random&size=48",
+            "alt": "Emily"
+          },
+          "name": "Emily Wong",
+          "location": "Portland, OR"
+        }
+      ],
+      "summary": [
+        {
+          "value": "4.9",
+          "label": "Average Rating"
+        },
+        {
+          "value": "2,000+",
+          "label": "Satisfied Customers"
+        },
+        {
+          "value": "100%",
+          "label": "Satisfaction Guarantee"
+        }
+      ]
+    },
+    "faq": {
+      "label": "FAQ",
+      "title": "Frequently Asked",
+      "highlight": "Questions",
+      "description": "Everything you need to know before scheduling your service. If you don't see your question here, just give us a call.",
+      "items": [
+        {
+          "question": "How quickly can you respond to an emergency?",
+          "answer": "We offer 24/7 emergency service and typically arrive within 60 minutes of your call. Our team is standing by day and night, including weekends and holidays."
+        },
+        {
+          "question": "Are you licensed and insured?",
+          "answer": "Yes, we are fully licensed and insured in all areas we serve. We carry liability insurance and workers' compensation coverage for your complete peace of mind."
+        },
+        {
+          "question": "What brands of HVAC equipment do you service?",
+          "answer": "We service all major brands including Carrier, Trane, Lennox, Rheem, Goodman, Bryant, and many more. Our technicians are trained on all makes and models."
+        },
+        {
+          "question": "Do you offer financing options?",
+          "answer": "Yes, we partner with trusted financing providers to offer flexible payment plans for repairs, replacements, and new installations. Ask us about 0% interest options."
+        },
+        {
+          "question": "How often should I schedule maintenance?",
+          "answer": "We recommend a seasonal tune-up twice a year - once in the spring for your AC, and once in the fall for your heating system. Our maintenance plans make it easy."
+        },
+        {
+          "question": "Do you provide free estimates?",
+          "answer": "Absolutely. We offer free, no-obligation estimates for all repairs, replacements, and new installations. We'll assess your system and provide a clear, upfront price."
+        }
+      ],
+      "cta": {
+        "title": "Still have questions? We're here to help.",
+        "description": "Our friendly team is ready to answer any question you have - no pressure, just honest advice.",
+        "buttonText": "Talk to an Expert",
+        "buttonLink": "#"
+      }
+    },
+    "contact": {
+      "label": "Get Started",
+      "title": "Request Service",
+      "highlight": "Today",
+      "description": "Book online or call us now - we're ready to help.",
+      "cards": [
+        {
+          "title": "Book Online",
+          "description": "Schedule your service instantly using our online booking system. Choose a time that works best for you.",
+          "buttonText": "Book Service",
+          "buttonLink": "#"
+        },
+        {
+          "title": "Call Us Now",
+          "description": "Speak directly with one of our friendly HVAC specialists. We're available 24/7 for emergencies.",
+          "buttonText": "(555) 123-4567",
+          "buttonLink": "#"
+        }
+      ],
+      "formTitle": "Quick Service Request",
+      "fields": {
+        "namePlaceholder": "Full Name",
+        "phonePlaceholder": "Phone Number",
+        "emailPlaceholder": "Email Address",
+        "servicePlaceholder": "Select Service Type",
+        "messagePlaceholder": "Brief description of your issue (optional)",
+        "services": [
+          "AC Repair",
+          "Heating Repair",
+          "Emergency Service",
+          "Maintenance Plan",
+          "New Installation",
+          "Duct Cleaning"
+        ],
+        "submitText": "Submit Request"
+      },
+      "trustBadges": [
+        "Licensed & Insured",
+        "5-Star Rated",
+        "24/7 Support"
+      ]
+    }
+  }
+}
